@@ -1,0 +1,7 @@
+@"
+fastapi
+uvicorn
+python-multipart
+google-genai
+python-dotenv
+"@ | Out-File -Encoding utf8 requirements.txt
